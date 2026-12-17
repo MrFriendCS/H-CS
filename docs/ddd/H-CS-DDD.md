@@ -1,5 +1,6 @@
 # Database Design and Development
 
+
 ## Notes
 
 All the code examples use SQLite.
@@ -44,6 +45,7 @@ Four records from each table used in the examples are shown below.
 | 2     | Cat Flu                | 19.30 |
 | 3     | Distemper              | 34.75 |
 | 4     | Feline Leukaemia Virus | 25.35 |
+
 
 #### ER Diagram
 
