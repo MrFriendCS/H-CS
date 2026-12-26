@@ -24,11 +24,9 @@ The scope of a variable is the part of a program in which the variable can be ac
 
 - Accessible within that sub-program.
 
-- Can have the same name as local variables in other sub-programs without interfering with them.
+- Can have the same name as global variables, or local variables in other sub-programs.
 
 - Formal parameters are local to their sub-program.
-
-- Can have the same name as global variables, or local variables in other sub-programs.
 
 
 ### Global variables
@@ -44,10 +42,12 @@ The scope of a variable is the part of a program in which the variable can be ac
 
 | Variable | Type   | Scope |
 | -------- | ----   | ----- |
-| number   | Local  | doubleNumber |
-| result   | Local  | doubleNumber |
-| number   | Global | everywhere |
-| result   | Global | everywhere |
+| number   | Local  | doubleNumber() |
+| result   | Local  | doubleNumber() |
+| number   | Global | Main program and sub-programs |
+| result   | Global | Main program and sub-programs |
+
+When a local variable has the same name as a global variable, the local variable takes precedence within that sub-program.
 
 ``` python
 def doubleNumber(number: int) -> int:
@@ -70,7 +70,7 @@ number: int = 5
 result: int = 0
 
 # Double number
-answer = doubleNumber(number)
+result = doubleNumber(number)
 
 # Display result
 print(result)

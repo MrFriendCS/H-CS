@@ -68,7 +68,9 @@ string[start : stop]
 ```
 
 **Notes:**
+
 * The `stop` value is always one more than the last character to be included.
+
 * The number of characters selected can be calculated using `stop`-`start`
 
 ``` python

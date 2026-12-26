@@ -21,7 +21,7 @@ def functionName(formalParameter1: dataType, formalParameter2: dataType, ...) ->
     return <result>
 ```
 
-A function can be called from the main program, or from another sub-routine.
+A function can be called from the main program, or from another sub-program.
 The function call can pass zero, one, or more actual parameters to the function.
 
 ``` python
@@ -48,7 +48,7 @@ def pickRandom() -> int:
     return randomNumber
 ```
 
-This function can be called from the main program, or from another sub-routine.
+This function can be called from the main program, or from another sub-program.
 
 ``` python
 myNumber = pickRandom()
@@ -61,7 +61,7 @@ print("Random number: " + str(myNumber))
 
 | Formal | Actual |
 | ------ | ------ |
-| power  | 2 |
+| number | 2 |
 
 ``` python
 def square(number: int) -> int:
@@ -77,11 +77,11 @@ def square(number: int) -> int:
     return squared
 ```
 
-This function can be called from the main program, or from another sub-routine.
+This function can be called from the main program, or from another sub-program.
 
 ``` python
 result = square(2)
-
+ 
 print("Result: " + str(result))
 ```
 
@@ -107,7 +107,7 @@ def powerOf(number: int, power: int) -> int:
     return result
 ```
 
-This function can be called from the main program, or from another sub-routine.
+This function can be called from the main program, or from another sub-program.
 
 ``` python
 result = powerOf(5, 3)

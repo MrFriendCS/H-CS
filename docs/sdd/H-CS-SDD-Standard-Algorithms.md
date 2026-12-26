@@ -45,9 +45,13 @@ else:
 
 ## Find minimum (or maximum) - array
 
-Assign the value in the ***first*** element as the minimum, or maximum.
-Loops from the ***second*** element to the end of the array.
-Each element compared with the current `minimum`.
+Assign the value in the first element as the `minimum`.
+Loop from the second element to the end of the array.
+
+Compare each element with the current `minimum`.
+If the element is smaller, update the `minimum`.
+
+To find the maximum, change the comparison from `<` to `>`.
 
 ``` python
 heights: list[float] = [1.78, 1.63, 1.89, 1.59]

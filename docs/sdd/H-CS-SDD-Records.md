@@ -41,7 +41,7 @@ name = person2.name
 print(name)
 ```
 
-An field value can be updated.
+A field value can be updated.
 
 ``` python
 person2.age = person2.age + 1
@@ -63,7 +63,12 @@ people: list[Person] = [Person() for index in range(4)]
 ``` python
 # Update name in first record
 people[0].name = "Alan"
+
+
+# Update age in first record
 people[0].age = 24
+
+# Update height in first record
 people[0].height = 1.78
 
 # Update second record

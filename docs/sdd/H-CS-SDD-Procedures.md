@@ -18,7 +18,7 @@ def procedureName(formalParameter1: dataType, formalParameter2: dataType, ...) -
     <procedure code>
 ```
 
-A procedure can be called from the main program, or from another sub-routine.
+A procedure can be called from the main program, or from another sub-program.
 The procedure call can pass zero, one, or more actual parameters to the procedure.
 
 ``` python
@@ -45,7 +45,7 @@ def pickRandom() -> None:
     print("Random number: " + str(randomNumber))
 ```
 
-This procedure can be called from the main program, or from another sub-routine.
+This procedure can be called from the main program, or from another sub-program.
 
 ``` python
 pickRandom()
@@ -56,7 +56,7 @@ pickRandom()
 
 | Formal | Actual |
 | ------ | ------ |
-| power  | 2 |
+| number | 2 |
 
 
 
@@ -74,7 +74,7 @@ def square(number: int) -> None:
     print("The square of " + str(number) + " is " + str(squared))
 ```
 
-This procedure can be called from the main program, or from another sub-routine.
+This procedure can be called from the main program, or from another sub-program.
 
 ``` python
 square(2)
@@ -85,8 +85,8 @@ square(2)
 
 | Formal | Actual |
 | ------ | ------ |
-| 5      | number |
-| 3      | power |
+| number | 5 |
+| power  | 3 |
 
 ``` python
 def powerOf(number: int, power: int) -> None:
@@ -102,7 +102,7 @@ def powerOf(number: int, power: int) -> None:
     print(str(number) + " raised to the power of " + str(power) + " is " + str(result))
 ```
 
-This procedure can be called from the main program, or from another sub-routine.
+This procedure can be called from the main program, or from another sub-program.
 
 ``` python
 powerOf(5, 3)
