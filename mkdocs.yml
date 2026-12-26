@@ -9,6 +9,7 @@ nav:
     - Home: index.md
     - SDD:
         - Software: sdd/H-CS-SDD.md
+        - Sub-programs: sdd/H-CS-SDD-Sub-programs.md
         - Procedures: sdd/H-CS-SDD-Procedures.md
         - Functions: sdd/H-CS-SDD-Functions.md
         - main(): sdd/H-CS-SDD-Main.md

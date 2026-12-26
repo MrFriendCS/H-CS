@@ -11,6 +11,7 @@ Python starts counting from zero.
 #### Positive index
 
 Positive index values, with `0` being the first element.
+
 ```
 Index: 0  1  2  3  4  5  6  7  8  9  10
 Value: H  e  l  l  o     W  o  r  l  d
@@ -35,14 +36,26 @@ print("Hello World"[6])
 ```
 
 ``` python
+'W'
+```
+
+``` python
 # Negative index
 print("Hello World"[-5])
+```
+
+``` python
+'W'
 ```
 
 ``` python
 myString = "Hello World"
 myCharacter = myString[1]
 print(myCharacter)
+```
+
+``` python
+'e'
 ```
 
 
@@ -63,9 +76,17 @@ print("Hello World"[0:4])
 ```
 
 ``` python
+'Hell'
+```
+
+``` python
 myString = "Hello World"
 mySubstring = myString[6:11]
 print(mySubstring)
+```
+
+``` python
+'World'
 ```
 
 
@@ -79,6 +100,10 @@ mySubstring = myString[ :4]
 print(mySubstring)
 ```
 
+``` python
+'Hell'
+```
+
 
 ### Right substring
 
@@ -90,12 +115,20 @@ mySubstring = myString[6: ]
 print(mySubstring)
 ```
 
+``` python
+'World'
+```
+
 Using negative index values can be easier.
 
 ``` python
 myString = "Hello World"
 mySubstring = myString[-5: ]
 print(mySubstring)
+```
+
+``` python
+'World'
 ```
 
 
@@ -105,4 +138,8 @@ print(mySubstring)
 myString = "Hello World"
 mySubstring = myString[3:8]
 print(mySubstring)
+```
+
+``` python
+'lo Wo'
 ```

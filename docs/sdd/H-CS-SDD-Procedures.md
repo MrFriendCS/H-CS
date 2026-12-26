@@ -1,11 +1,12 @@
 # Procedures
 
-A procedure is a type of sub-routine that ***does not*** return a value.
-It must be defined before it can be used.
+A procedure is a type of sub-routine that performs a task ***without*** returning a value.
+It may display information, write data to a file or update a data structure.
+A procedure must be defined before its call is executed.
 
 When a procedure is defined it can have zero, one, or more parameters.
 These are known as formal parameters.
-The formal parameters will 'catch' values that are passed to the procedure when it is 'called'.
+Formal parameters receive the values supplied by the actual parameters when the procedure is called.
 
 
 ## Example - General
@@ -34,7 +35,7 @@ def pickRandom() -> None:
     # Get extra code
     import random
     
-    # Intialise local variable
+    # Initialise local variable
     randomNumber: int = 0
     
     # Pick random number
@@ -53,13 +54,17 @@ pickRandom()
 
 ## Example - One formal parameter
 
+| Formal | Actual |
+| ------ | ------ |
+| 2      | number |
+
 
 
 ``` python
 def square(number: int) -> None:
     """Displays the square of a number."""
     
-    # Intialise local variable
+    # Initialise local variable
     squared: int = 0
     
     # Calculate result
@@ -78,11 +83,16 @@ square(2)
 
 ## Example - Multiple formal parameters
 
+| Formal | Actual |
+| ------ | ------ |
+| 5      | number |
+| 3      | power |
+
 ``` python
 def powerOf(number: int, power: int) -> None:
     """Displays a number raised to a power."""
     
-    # Intialise local variable
+    # Initialise local variable
     result: int = 0
     
     # Calculate result

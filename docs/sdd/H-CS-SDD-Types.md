@@ -1,6 +1,6 @@
 # Type Hinting
 
-Type hinting is used to show what data type or data structure is passed to a subprogram or returned from a function.
+Type hinting indicates the expected data type or data structure of a variable, parameter or returned value.
 
 
 ## Single Data Type / Data Structure
@@ -27,16 +27,14 @@ def myFunction() -> str:
 def myFunction() -> list[int]:
     """Example of returning an array of integers."""
     
-    return [1, 2, 4, 9, 16, 25]
+    return [1, 4, 9, 16, 25]
 ```
 
 
 ## Multiple Data Types / Data Structures
 
-When multiple values are returned, they are returned as a **tuple**.
-
-A tuple can be thought of as similar to an array.
-Tuples are not part of Higher CS, but are used when working with Python.
+A function can return multiple values.
+In Python, these values are grouped together in a tuple [term not part of Higher] and can be assigned to individual variables.
 
 
 ``` python

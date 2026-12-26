@@ -2,9 +2,10 @@
 
 **Note:** The standard algorithms are shown working with a single array but they could equally work with parallel arrays or an array of records.
 
+
 ## Linear search - array
 
-Finds the first occurrence and then ***stops*** searching.
+The search continues while the target has not been found and there are still elements to examine.
 
 ``` python
 names: list[str] = ["Alan", "Beth", "Carl", "Dina"]
@@ -15,17 +16,22 @@ index: int = 0
 while not found and index < len(names):
 
     # Compare current value with target value
-    if names[index] == "Carl":
+    if names[index] == "Eva":
+    
         # Set flag to true
         found = True
+        
     else:
+    
         # Increment index
         index = index + 1
 
 # Display result
 if found:
+
     print("Found at index " + str(index))
 else:
+
     print("Not found")
 ```
 
@@ -44,7 +50,7 @@ minimum: float = heights[0]
 # Repeat for remaining values
 for index in range(1, len(heights)):
 
-    # Compare current value with minimim
+    # Compare current value with minimum
     if heights[index] < minimum:
     
         # Update minimum value
@@ -60,7 +66,7 @@ print("Minimum: " + str(minimum))
 Counts all occurrences.
 
 ``` python
-names: list[str] = ["Alan", "Beth", "Carl", "Dina"]
+names: list[str] = ["Alan", "Beth", "Carl", "Dina", "Carl"]
 count: int = 0
 
 # Repeat for each value

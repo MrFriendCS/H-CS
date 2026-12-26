@@ -1,8 +1,11 @@
 # Records
 
-The code to produce a record needs to be imported before it can be used.
+A record is a data structure that groups together related data items, called fields.
+Each field has a name and a data type.
+The fields can have different data types.
 
-A record is defined with attributes, which can have default values.
+A record is defined using named fields, which can have default values.
+In Python, these fields are accessed as attributes.
 
 ``` python
 # Get extra code
@@ -30,7 +33,7 @@ Attribute values can be accessed using the form:
 recordName.attributeName
 ```
 
-An attribute value from a record can retrieved.
+A field value can be retrieved from a record.
 
 ``` python
 name = person2.name
@@ -49,7 +52,8 @@ print(person2)
 
 ## Array of records
 
-Initialising an array of records uses a loop to ensure that each element has an individual record.  If a loop is not used, each element has a copy of the same record, and that can cause problems.
+Each element in an array of records must contain an independent record.
+Creating a new record during each iteration of a loop ensures that changing one record does not affect another.
 
 ``` python
 # Create an array of 4 records
@@ -59,9 +63,17 @@ people = [Person() for index in range(4)]
 ``` python
 # Update name in first record
 people[0].name = "Alan"
+people[1].age = 24
+people[2].height = 1.78
 
 # Update second record
 people[1] = Person("Beth",  23,  1.63)
+
+# Update third record
+people[2] = Person("Carl",  22,  1.89)
+
+# Update last record
+people[3] = Person("Dina",  21,  1.59)
 ```
 
 ``` python
@@ -77,6 +89,7 @@ print(people[1].age)
 # Display first 2 characters of name in second record
 print(people[1].name[ :2])
 ```
+
 
 ### Traverse an array of records
 

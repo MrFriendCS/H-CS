@@ -1,13 +1,13 @@
 # Functions
 
-A function is a type of sub-routine that ***does*** return a value.
-It must be defined before it can be used.
+A function is a type of sub-routine that ***returns*** a value.
+A function be defined before its call is executed.
 
 When a function is defined it can have zero, one, or more parameters.
 These are known as formal parameters.
-The formal parameters will 'catch' values that are passed to the function when it is 'called'.
+Formal parameters receive the values supplied by the actual parameters when the procedure is called.
 
-The returned value is normally assigned to a variable, or it can be used in another sub-routine.
+The returned value can be assigned to a variable, used in an expression, passed to another sub-program, or displayed.
 
 
 ## Example - General
@@ -38,14 +38,14 @@ def pickRandom() -> int:
     # Get extra code
     import random
     
-    # Intialise local variable
+    # Initialise local variable
     randomNumber: int = 0
     
     # Pick random number
     randomNumber = random.randint(1, 10)
     
     # Return random number
-    return(randomNumber)
+    return randomNumber
 ```
 
 This function can be called from the main program, or from another sub-routine.
@@ -58,6 +58,10 @@ print("Random number: " + str(myNumber))
 
 
 ## Example - One formal parameter
+
+| Formal | Actual |
+| ------ | ------ |
+| 2      | power |
 
 ``` python
 def square(number: int) -> int:
@@ -84,6 +88,11 @@ print("Result: " + str(result))
 
 ## Example - Multiple formal parameters
 
+| Formal | Actual |
+| ------ | ------ |
+| 5      | number |
+| 3      | power |
+
 ``` python
 def powerOf(number: int, power: int) -> int:
     """Calculates a number raised to a power."""
@@ -109,7 +118,8 @@ print("Result: " + str(result))
 
 ## Return multiple values
 
-Functions can return a tuple [term not part of Higher] that contains multiple values, similar to an array.  These values can be assigned to individual variables when returned.
+A function can return multiple values.
+In Python, these values are grouped together in a tuple [term not part of Higher] and can be assigned to individual variables.
 
 ``` python
 def myData() -> tuple[int, str]:

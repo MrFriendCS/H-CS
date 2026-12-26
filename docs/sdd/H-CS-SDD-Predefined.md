@@ -14,6 +14,13 @@ print(myASCII)
 ```
 
 
+### Output
+
+``` python
+65
+```
+
+
 ## ASCII to character
 
 Converts an integer to a character.
@@ -24,6 +31,13 @@ myASCII = 97
 myCharacter = chr(myASCII)
 
 print(myCharacter)
+```
+
+
+### Output
+
+``` python
+'a'
 ```
 
 
@@ -43,6 +57,13 @@ print(myInt)
 ```
 
 
+### Output
+
+``` python
+2
+```
+
+
 ## Modulus
 
 The modulus is the remainder when doing division.
@@ -53,4 +74,11 @@ The modulus is the remainder when doing division.
 myModulus = 13 % 5
 
 print(myModulus)
+```
+
+
+### Output
+
+``` python
+3
 ```

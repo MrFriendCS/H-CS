@@ -1,6 +1,9 @@
 # File handling
 
-Reading and writing a `csv` or `txt` file can be achieved using the same code, just change the file extension.
+CSV and TXT files are both text files and can be opened, read, written and closed using the same file-handling operations.
+How the data is processed depends on the way it is organised within the file.
+
+A sequential file is processed in order, starting at the beginning of the file and working through the data one line at a time.
 
 **Note:** Anything read from a file is a string.
 If the value represents another data type then it must be cast to that data type.

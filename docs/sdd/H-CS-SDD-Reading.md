@@ -1,8 +1,9 @@
 # Reading from a File
 
-If the number of lines to be read from a file is known then a fixed loop can be used, otherwise a conditional loop can be used.  Alternatively, the unknown number of lines can be counted, and then a fixed loop used.
+If the number of lines to be read from a file is known then a fixed loop can be used, otherwise a conditional loop can be used.
+Alternatively, the unknown number of lines can be counted, and then a fixed loop used.
 
-File are opened in read mode (`r`).
+Files are opened in read mode (`r`).
 
 
 ## Fixed loop
@@ -47,6 +48,9 @@ file.close()
 
 ## Conditional loop
 
+When the end of a file is reached, the command `readline()` returns an empty string.
+This can be used as the terminating condition for a conditional loop.
+
 ``` python
 # Make a connection to the file
 file = open("people.csv" ,"r", encoding="utf-8")
@@ -84,7 +88,7 @@ line = file.readline()
 # Loop if variable not empty
 while line != "":
 
-    # Incrememnt count
+    # Increment count
     count = count + 1
 
     # Read next line
@@ -123,7 +127,7 @@ for index in range(4):
     # Split the line at the commas
     data = line.split(",")
 
-    # 1. Remove non-printing characters
+    # 1. Remove leading and trailing whitespace
     # 2. Cast as appropriate
     # 3. Assign to data structure
     names[index] = data[0].strip()
@@ -161,7 +165,7 @@ for index in range(4):
     # Split the line at the commas
     data = line.split(",")
 
-    # 1. Remove non-printing characters
+    # 1. Remove leading and trailing whitespace
     # 2. Cast as appropriate
     # 3. Assign to data structure
     people[index].name = data[0].strip()
