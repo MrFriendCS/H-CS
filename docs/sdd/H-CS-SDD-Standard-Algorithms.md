@@ -51,7 +51,7 @@ Loop from the second element to the end of the array.
 Compare each element with the current `minimum`.
 If the element is smaller, update the `minimum`.
 
-To find the maximum, change the comparison from `<` to `>`.
+To find the `maximum`, change the comparison from `<` to `>` and update the variable name and output accordingly.
 
 ``` python
 heights: list[float] = [1.78, 1.63, 1.89, 1.59]
