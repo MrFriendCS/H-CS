@@ -26,13 +26,20 @@ heights: list[float] = [0.0 for index in range (4)]
 
 ## Populating Arrays
 
-For Higher CS, 0arallel arrays are normally pupulated using data from an extrenal file.
+For Higher CS, parallel arrays are normally populated using data from an external file.
 
 
 ## Example
 
 ``` python
-for index in range(len(names):
+# Initialise parallel arrays
+names: list[str] = ["Alan", "Beth", "Carl", "Dina"]
+ages: list[int] = [24, 23, 22, 21]
+heights: list[float] = [1.78, 1.63, 1.89, 1.59]
 
-    print(names(index) + " is " + ages(index) + " years old.")
+# Loop for each person
+for index in range(len(names)):
+
+    # Display info
+    print(names[index] + " is " + str(ages[index]) + " years old.")
 ```

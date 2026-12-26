@@ -22,7 +22,7 @@ for index in range(4):
     line = file.readline()
 
     """Additional code goes here."""
-    print(line)
+    print(line)  ## Includes whitespace
 
 # Close the connection to the file
 file.close()
@@ -104,6 +104,7 @@ file.close()
 **Note:** An assumption is that the maximum array size is known, and the file contains that number of rows.
 
 Declare parallel arrays that are large enough to hold the data.
+This example assumes that the file contains exactly four records.
 
 ``` python
 # Initialise data structures
@@ -144,10 +145,11 @@ file.close()
 **Note:** An assumption is that the maximum array size is known, and the file contains that number of rows.
 
 Declare an array of records large enough to hold the data.
+This example assumes that the file contains exactly four records.
 
 ``` python
 # Initialise data structures
-people = [Person() for index in range(4)]
+people: list[Person] = [Person() for index in range(4)]
 data: list[str] = ["" for index in range (3)]
 
 # Initialise variable

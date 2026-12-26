@@ -1,4 +1,4 @@
-# Writing parallel arrays to a file
+# Writing to a File
 
 **Notes:**
 
@@ -6,7 +6,7 @@
 
 * The example will create a `csv` file.
 
-File are opened in write mode (`w`).
+Files are opened in write mode (`w`).
 If the file exists it will be overwritten, otherwise it will be created.
 
 

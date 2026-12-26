@@ -16,7 +16,7 @@ print(myASCII)
 
 ### Output
 
-``` python
+```
 65
 ```
 
@@ -36,15 +36,15 @@ print(myCharacter)
 
 ### Output
 
-``` python
-'a'
+```
+a
 ```
 
 
 ## Floating-point numbers to integers
 
-This removes the decimal part of the value.
-It does not round.
+Converting a floating-point number to an integer truncates the value by removing the fractional part.
+It does not round the value.
 
 *Note*: 13 &divide; 5 = 2.6
 
@@ -59,7 +59,7 @@ print(myInt)
 
 ### Output
 
-``` python
+```
 2
 ```
 
@@ -79,6 +79,6 @@ print(myModulus)
 
 ### Output
 
-``` python
+```
 3
 ```

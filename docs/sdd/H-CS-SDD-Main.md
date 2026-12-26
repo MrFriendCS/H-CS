@@ -3,7 +3,7 @@
 The main program (`main()`) controls the overall sequence of a program by calling the appropriate sub-programs.
 These sub-programs can also call other sub-programs.
 
-Using `main()` allows the procedures and functions with the program to be tested individually.
+Separating the main program from the other sub-programs makes it easier to test individual procedures and functions.
 
 
 ## Sub-programs
@@ -16,7 +16,7 @@ def myFunction(value1: int, value2: int) -> int:
     return (value1 + value2)
 
 
-def myProcedure(number) -> None:
+def myProcedure(number: int) -> None:
     """An example procedure."""
     
     # Display the formal parameter
@@ -28,7 +28,7 @@ def myProcedure(number) -> None:
 
 ``` python
 def main() -> None:
-    """Code that calls other functions goes here."""
+    """Code that calls other sub-programs goes here."""
     
     # Initialise variable
     answer: int = 0

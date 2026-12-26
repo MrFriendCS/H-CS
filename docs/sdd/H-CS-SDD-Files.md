@@ -5,7 +5,7 @@ How the data is processed depends on the way it is organised within the file.
 
 A sequential file is processed in order, starting at the beginning of the file and working through the data one line at a time.
 
-**Note:** Anything read from a file is a string.
+**Note:** Data read from a text file using `readline()` is returned as a string.
 If the value represents another data type then it must be cast to that data type.
 
 
@@ -28,3 +28,11 @@ Beth,23,1.63
 Carl,22,1.89
 Dina,21,1.59
 ```
+
+From the data above:
+
+- Each line represents a record
+
+- Each record contains three fields
+
+- The comma acts as a delimiter between fields

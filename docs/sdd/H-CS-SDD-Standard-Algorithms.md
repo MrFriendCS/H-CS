@@ -35,11 +35,19 @@ else:
     print("Not found")
 ```
 
+| Target | Result |
+| ------ | ------ |
+| Alan   | Found at index 0 |
+| Carl   | Found at index 2 |
+| Dina   | Found at index 3 |
+| Eva    | Not found |
+
 
 ## Find minimum (or maximum) - array
 
 Assign the value in the ***first*** element as the minimum, or maximum.
 Loops from the ***second*** element to the end of the array.
+Each element compared with the current `minimum`.
 
 ``` python
 heights: list[float] = [1.78, 1.63, 1.89, 1.59]
@@ -64,6 +72,7 @@ print("Minimum: " + str(minimum))
 ## Count occurrences - array
 
 Counts all occurrences.
+Every element must be examined because further occurrences may appear later in the array.
 
 ``` python
 names: list[str] = ["Alan", "Beth", "Carl", "Dina", "Carl"]

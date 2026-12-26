@@ -4,7 +4,7 @@ There are two types of sub-programs:
 
 * Procedures - Do not return a value
 
-* Funstions - Return a value
+* Functions - Return a value
 
 When a sub-program is defined it can have zero, one, or more parameters.
 These are known as formal parameters.
@@ -28,10 +28,12 @@ The scope of a variable is the part of a program in which the variable can be ac
 
 - Formal parameters are local to their sub-program.
 
+- Can have the same name as global variables, or local variables in other sub-programs.
+
 
 ### Global variables
 
-- Defined outside the sub-programs.
+- Defined outside of sub-programs.
 
 - Can be accessed by different sub-programs, subject to the rules of the programming language.
 
@@ -39,6 +41,13 @@ The scope of a variable is the part of a program in which the variable can be ac
 
 
 ### Example
+
+| Variable | Type   | Scope |
+| -------- | ----   | ----- |
+| number   | Local  | doubleNumber |
+| result   | Local  | doubleNumber |
+| number   | Global | everywhere |
+| result   | Global | everywhere |
 
 ``` python
 def doubleNumber(number: int) -> int:
@@ -54,16 +63,15 @@ def doubleNumber(number: int) -> int:
     return result
 
 
-def main() -> None:
-    """Main program."""
+# Main program
 
-    # Initialise local variables
-    number: int = 5
-    answer: int = 0
+# Initialise global variables
+number: int = 5
+result: int = 0
 
-    # Double number
-    answer = doubleNumber(number)
+# Double number
+answer = doubleNumber(number)
 
-    # Display result
-    print(answer)
+# Display result
+print(result)
 ```

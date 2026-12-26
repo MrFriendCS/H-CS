@@ -1,16 +1,16 @@
 # Functions
 
-A function is a type of sub-routine that ***returns*** a value.
-A function be defined before its call is executed.
+A function is a type of sub-program that ***returns*** a value.
+A function must be defined before its call is executed.
 
 When a function is defined it can have zero, one, or more parameters.
 These are known as formal parameters.
-Formal parameters receive the values supplied by the actual parameters when the procedure is called.
+Formal parameters receive the values supplied by the actual parameters when the function is called.
 
 The returned value can be assigned to a variable, used in an expression, passed to another sub-program, or displayed.
 
 
-## Example - General
+## Example - General structure
 
 ``` python
 def functionName(formalParameter1: dataType, formalParameter2: dataType, ...) -> returnDataType:
@@ -61,7 +61,7 @@ print("Random number: " + str(myNumber))
 
 | Formal | Actual |
 | ------ | ------ |
-| 2      | power |
+| power  | 2 |
 
 ``` python
 def square(number: int) -> int:
@@ -90,8 +90,8 @@ print("Result: " + str(result))
 
 | Formal | Actual |
 | ------ | ------ |
-| 5      | number |
-| 3      | power |
+| number | 5 |
+| power  | 3 |
 
 ``` python
 def powerOf(number: int, power: int) -> int:

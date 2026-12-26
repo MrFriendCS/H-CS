@@ -27,10 +27,10 @@ person1: Person = Person()
 person2: Person = Person("Beth", 23, 1.63)
 ```
 
-Attribute values can be accessed using the form:
+Field values can be accessed using the form:
 
 ```
-recordName.attributeName
+recordName.fieldName
 ```
 
 A field value can be retrieved from a record.
@@ -41,7 +41,7 @@ name = person2.name
 print(name)
 ```
 
-An attribute value can be updated.
+An field value can be updated.
 
 ``` python
 person2.age = person2.age + 1
@@ -57,14 +57,14 @@ Creating a new record during each iteration of a loop ensures that changing one 
 
 ``` python
 # Create an array of 4 records
-people = [Person() for index in range(4)]
+people: list[Person] = [Person() for index in range(4)]
 ```
 
 ``` python
 # Update name in first record
 people[0].name = "Alan"
-people[1].age = 24
-people[2].height = 1.78
+people[0].age = 24
+people[0].height = 1.78
 
 # Update second record
 people[1] = Person("Beth",  23,  1.63)

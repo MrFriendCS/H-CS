@@ -8,9 +8,9 @@ Python starts counting from zero.
 ### Index values
 
 
-#### Positive index
+#### Counting from the start
 
-Positive index values, with `0` being the first element.
+Index values start with `0`, for the first element.
 
 ```
 Index: 0  1  2  3  4  5  6  7  8  9  10
@@ -18,9 +18,9 @@ Value: H  e  l  l  o     W  o  r  l  d
 ```
 
 
-#### Negative index
+#### Counting from the end
 
-Negative index values, with `-1` being the last element.
+Index values start with `-1`, for the last element.
 
 ```
 Index: -11  -10  -9  -8  -7  -6  -5  -4  -3  -2  -1
@@ -35,8 +35,8 @@ Value:   H    e   l   l   o       W   o   r   l   d
 print("Hello World"[6])
 ```
 
-``` python
-'W'
+```
+W
 ```
 
 ``` python
@@ -44,8 +44,8 @@ print("Hello World"[6])
 print("Hello World"[-5])
 ```
 
-``` python
-'W'
+```
+W
 ```
 
 ``` python
@@ -54,8 +54,8 @@ myCharacter = myString[1]
 print(myCharacter)
 ```
 
-``` python
-'e'
+```
+e
 ```
 
 
@@ -75,8 +75,8 @@ string[start : stop]
 print("Hello World"[0:4])
 ```
 
-``` python
-'Hell'
+```
+Hell
 ```
 
 ``` python
@@ -85,8 +85,8 @@ mySubstring = myString[6:11]
 print(mySubstring)
 ```
 
-``` python
-'World'
+```
+World
 ```
 
 
@@ -100,8 +100,8 @@ mySubstring = myString[ :4]
 print(mySubstring)
 ```
 
-``` python
-'Hell'
+```
+Hell
 ```
 
 
@@ -115,8 +115,8 @@ mySubstring = myString[6: ]
 print(mySubstring)
 ```
 
-``` python
-'World'
+```
+World
 ```
 
 Using negative index values can be easier.
@@ -127,8 +127,8 @@ mySubstring = myString[-5: ]
 print(mySubstring)
 ```
 
-``` python
-'World'
+```
+World
 ```
 
 
@@ -140,6 +140,6 @@ mySubstring = myString[3:8]
 print(mySubstring)
 ```
 
-``` python
-'lo Wo'
+```
+lo Wo
 ```

@@ -1,6 +1,6 @@
 # Procedures
 
-A procedure is a type of sub-routine that performs a task ***without*** returning a value.
+A procedure is a type of sub-program that performs a task ***without*** returning a value.
 It may display information, write data to a file or update a data structure.
 A procedure must be defined before its call is executed.
 
@@ -9,7 +9,7 @@ These are known as formal parameters.
 Formal parameters receive the values supplied by the actual parameters when the procedure is called.
 
 
-## Example - General
+## Example - General structure
 
 ``` python
 def procedureName(formalParameter1: dataType, formalParameter2: dataType, ...) -> None:
@@ -56,7 +56,7 @@ pickRandom()
 
 | Formal | Actual |
 | ------ | ------ |
-| 2      | number |
+| power  | 2 |
 
 
 

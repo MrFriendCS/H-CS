@@ -11,4 +11,4 @@ These notes are focused on Higher Computing Science so some terms are used diffe
 
 * Any reference to a `procedure` will be a `function` that does not return a value.
 
-* Any reference to a record is a Class using the @dataclass decorator.
+* Any reference to a `record` is a class implemented using the `@dataclass` decorator.
