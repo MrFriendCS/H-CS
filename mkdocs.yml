@@ -30,6 +30,7 @@ nav:
         - Aggregate functions: ddd/H-CS-DDD-Aggregate.md
         - Group By: ddd/H-CS-DDD-Grouping.md
         - Views: ddd/H-CS-DDD-View.md
+        - Modify: ddd/H-CS-DDD-Update.md
         - Examples: ddd/H-CS-DDD-Examples.md
 
         

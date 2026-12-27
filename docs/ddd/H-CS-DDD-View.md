@@ -15,7 +15,7 @@ A `VIEW` is a named query that can be used in the same way as a table within ano
 ### Create a query
 
 ``` sql
-SELECT MIN(doB) AS minDOB
+SELECT MIN(dob) AS minDOB
     FROM Pet;
 ```
 

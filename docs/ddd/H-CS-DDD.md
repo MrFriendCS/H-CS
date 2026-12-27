@@ -31,10 +31,10 @@ Four records from each table used in the examples are shown below.
 
 | petID | vaxID | vaxDate    | reaction | paid |
 | ----- | ----- | -------    | -------- | ---- |
-| 2     | 4     | 2021-11-06 | FALSE    | FALSE |
-| 20    | 9     | 2021-09-05 | FALSE    | FALSE |
-| 19    | 2     | 2021-07-06 | FALSE    | TRUE |
-| 9     | 8     | 2021-03-05 | FALSE    | FALSE |
+| 2     | 4     | 2025-11-06 | FALSE    | FALSE |
+| 20    | 9     | 2025-09-05 | FALSE    | FALSE |
+| 19    | 2     | 2025-07-06 | FALSE    | TRUE |
+| 9     | 8     | 2025-03-05 | FALSE    | FALSE |
 
 
 #### Table: Vaccine

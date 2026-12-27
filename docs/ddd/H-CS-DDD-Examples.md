@@ -1,6 +1,6 @@
 # Examples
 
-Display the number of vaccinations given to each species during 2020.
+Display the number of vaccinations given to each species during 2024.
 Display the species receiving the most vaccinations first.
 
 
@@ -10,8 +10,8 @@ SELECT species,
     FROM Pet,
          Vaccination
     WHERE Pet.petID = Vaccination.petID
-        AND vaxDate >= "2020-01-01"
-        AND vaxDate <= "2020-12-31"
+        AND vaxDate >= "2024-01-01"
+        AND vaxDate <= "2024-12-31"
     GROUP BY species
     ORDER BY Jags DESC;
 ```
