@@ -37,7 +37,7 @@ SELECT *
 
 ## Example - Single Character
 
-A single character.
+A single character, followed by `at`.
 
 ``` sql
 SELECT *

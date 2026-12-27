@@ -1,7 +1,8 @@
 # GROUP BY
 
-`GROUP BY` groups rows that have the same value together, and removes duplicates.
-Aggregate functions can be used with each group.
+`GROUP BY` groups records that contain the same value in one or more specified fields.
+One result is returned for each group.
+Aggregate functions can be applied to the records within each group.
 
 The following example will return the `species` field from every record.
 Values will be repeated if they are repeated in the table.
@@ -11,7 +12,7 @@ SELECT species
     FROM Pet;
 ```
 
-The following example will group together `species` field from every record.
+The following example groups records that have the same value in the `species` field.
 Values will not be repeated, i.e. one row for each group.
 
 ``` sql
@@ -20,7 +21,7 @@ SELECT species
     GROUP BY species;
 ```
 
-**Note:** If fields and aggregate functions are both displayed then the fields must be in the `GROUP BY` clause, otherwise the result is meaningless.
+**Note:** When displaying fields alongside aggregate functions, include each field that is not part of an aggregate function in the `GROUP BY` clause.
 
 ``` sql
 SELECT species,

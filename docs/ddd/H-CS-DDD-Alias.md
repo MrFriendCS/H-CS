@@ -1,6 +1,6 @@
 # Alias
 
-To display search results with a different column heading instead of the field name the `AS` keyword is used.
+The `AS` keyword assigns an alternative column heading, called an alias, to a field or calculated value in the query results.
 
 ``` sql
 SELECT name AS Jag,
