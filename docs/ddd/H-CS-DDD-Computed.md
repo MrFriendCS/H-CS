@@ -7,7 +7,7 @@ An alias can be used to give the calculated value a meaningful column heading.
 
 ## Rounding
 
-Values can be rounded using the `ROUND()` keyword.
+Values can be rounded using the `ROUND()` function.
 
 
 ## Example
